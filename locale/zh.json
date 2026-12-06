@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "轻量记忆",
+    "description": "为 DSH 提供本地长期记忆：以 memory_add 写入、memory_search 混合召回，支持牢固度衰减，数据保存在本机 AgentDB 文件。"
+  }
+}

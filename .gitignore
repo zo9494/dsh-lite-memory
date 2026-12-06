@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.agentdb
+data/
+.dsh-lite-memory/
+.test-data/
+.test-cache/

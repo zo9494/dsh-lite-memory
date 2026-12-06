@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Lite memory",
+    "description": "Local long-term memory for DSH: write with memory_add, recall with hybrid memory_search, with strength decay. Data stays in a local AgentDB file."
+  }
+}

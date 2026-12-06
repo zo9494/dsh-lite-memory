@@ -1,0 +1,13 @@
+# dsh-lite-memory —— 随包分发的 profile patch（dsh.bundle 机制自动应用）
+#
+# 通过 `dsh plugin --profile <name> add <本项目路径>` 安装后，包会加入
+# profile 的 dsh.profile.bundles 层，本 patch 随该层生效，无需手动编辑
+# cordis.patch.yml。安装后重启 `dsh web`。
+#
+# 手动兜底（不使用 dsh plugin 时，把下行加入 profile 的 cordis.patch.yml）：
+#   - insert:
+#       - id: dsh-lite-memory
+#         name: dsh-lite-memory
+- insert:
+    - id: dsh-lite-memory
+      name: dsh-lite-memory
