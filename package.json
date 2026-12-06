@@ -1,6 +1,6 @@
 {
   "name": "dsh-lite-memory",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "DeepSeek Harness 轻量长期记忆插件：AgentDB + 本地嵌入模型",
   "type": "module",
   "main": "dist/plugin.js",
