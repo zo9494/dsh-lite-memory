@@ -12,6 +12,7 @@ import { installAutoRecall } from './auto-recall.js';
 import { downloadModel, getModelStatus, resetEmbedder, startModelLoad } from './embedding.js';
 import { MemoryStore } from './memory-store.js';
 import { findModel, MODELS } from './models.js';
+import { installSessionPrompt } from './prompt.js';
 import { resolveRuntimeScope } from './scope.js';
 import { getSettings, updateSettings } from './settings.js';
 import { memoryTools, toInputJsonSchema } from './tools.js';
@@ -333,6 +334,9 @@ export function apply(ctx: Context): void {
       },
     });
   }
+
+  // 会话提示词：每个新会话注入一次记忆使用说明，插件关闭后不再注入
+  installSessionPrompt(ctx);
 
   // 自动召回：每轮用户发言后检索相关记忆，是否启用由设置页开关决定
   installAutoRecall(ctx, getStore);
